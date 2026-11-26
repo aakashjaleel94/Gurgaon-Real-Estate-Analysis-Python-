@@ -1,2 +1,2 @@
 # Gurgaon-Real-Estate-Analysis-Python-
-Analysis of Gurgaon (India) property prices using a Kaggle dataset. Built with Python, pandas, matplotlib and seaborn. Cleans the data and answers 10 questions on prices by area, builder, BHK, status and RERA approval.
+I analyzed property listings from Gurgaon, India, using a public dataset I downloaded from Kaggle. I used Python (pandas, matplotlib, seaborn) to clean the data and answer 10 questions about house prices. For example, I looked at which areas are most expensive, whether bigger homes cost more, and whether ready-to-move homes cost more than homes under construction.
